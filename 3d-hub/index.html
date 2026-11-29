@@ -1148,7 +1148,9 @@
             <div class="brand-bar">
                 <a href="../index.html"><img src="logo.png" class="brand-logo" alt="Pei Ching 3D Hub Logo"></a>
                 <div>
-                    <h1 class="brand-title"><b>培青华小 3D 打印中心</b> <span style="font-size:0.82em; font-weight:600; color:#475569;">Pusat Cetakan 3D SJK(C) Pei Ching</span></h1>
+                    <h1 class="brand-title"><b>培青华小 3D 打印中心</b> <span
+                            style="font-size:0.82em; font-weight:600; color:#475569;">Pusat Cetakan 3D SJK(C) Pei
+                            Ching</span></h1>
                     <p class="brand-subtitle"><b>选择你想要制作的物品！</b> <i>Sila pilih barang yang ingin dicetak!</i></p>
                 </div>
             </div>
@@ -1182,7 +1184,8 @@
                 </p>
                 <div class="receipt-card" id="receipt-details"></div>
                 <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 16px;">
-                    <button type="button" class="btn" onclick="resetForNewOrder()">➕ 继续下一单 / Buat Pesanan Baharu</button>
+                    <button type="button" class="btn" onclick="resetForNewOrder()">➕ 继续下一单 / Buat Pesanan
+                        Baharu</button>
                     <button type="button" id="btn-receipt-open-board" class="btn-secondary"
                         style="display:none; padding: 12px 22px;" onclick="openBoothBoard()">
                         📋 查看老师报价进度 / Semak Sebut Harga
@@ -1198,12 +1201,14 @@
                             <div>
                                 <label for="id_student_name" style="margin-top: 0;"><b>你的名字</b> <i>Nama Anda</i>: <span
                                         style="color: #ef4444;">*</span></label>
-                                <input type="text" id="id_student_name" required placeholder="例如 / Contoh: 陈小明 / Ali bin Ahmad">
+                                <input type="text" id="id_student_name" required
+                                    placeholder="例如 / Contoh: 陈小明 / Ali bin Ahmad">
                             </div>
                             <div>
-                                <label for="id_student_class" style="margin-top: 0;"><b>你的班级 / 联系</b> <i>Kelas Anda</i>: <span
-                                        style="color: #ef4444;">*</span></label>
-                                <input type="text" id="id_student_class" required placeholder="例如 / Contoh: 6 Merah / 6M / 老师">
+                                <label for="id_student_class" style="margin-top: 0;"><b>你的班级 / 联系</b> <i>Kelas Anda</i>:
+                                    <span style="color: #ef4444;">*</span></label>
+                                <input type="text" id="id_student_class" required
+                                    placeholder="例如 / Contoh: 6 Merah / 6M / 老师">
                             </div>
                         </div>
 
@@ -1263,9 +1268,11 @@
                         <!-- 解压按键排列设计选择器 -->
                         <div id="field-clicker-layout" class="dynamic-field">
                             <label for="id_clicker_layout"><b>选择按键排列款式</b> <i>Pilih Rekaan Susunan Butang</i>:</label>
-                            <span class="helptext">每个按键 RM2.00（例如：3个按键 = RM6.00）；加钥匙圈 +RM1.00。<br><i>RM2.00 setiap butang (cth: 3 butang = RM6.00); tambah gelang kunci +RM1.00.</i></span>
+                            <span class="helptext">每个按键 RM2.00（例如：3个按键 = RM6.00）；加钥匙圈 +RM1.00。<br><i>RM2.00 setiap
+                                    butang (cth: 3 butang = RM6.00); tambah gelang kunci +RM1.00.</i></span>
                             <div id="clicker-layout-grid" class="clicker-layout-grid"></div>
-                            <select id="id_clicker_layout" class="sr-only-select" aria-label="选择按键排列款式 / Pilih Rekaan Susunan Butang">
+                            <select id="id_clicker_layout" class="sr-only-select"
+                                aria-label="选择按键排列款式 / Pilih Rekaan Susunan Butang">
                                 <option value="1x1" selected>1×1 单颗 (1 Butang) - RM 2.00</option>
                                 <option value="1x2">1×2 一排 (2 Butang) - RM 4.00</option>
                                 <option value="1x3">1×3 一排 (3 Butang) - RM 6.00</option>
@@ -1285,43 +1292,61 @@
                         <div id="section-makerworld" class="dynamic-field">
                             <div class="mw-video-box">
                                 <h4>🎬 教学视频：如何在 MakerWorld 找模型 / Panduan Video: Cara Cari Model di MakerWorld</h4>
-                                <video id="mw-tutorial-video" class="mw-video-player" src="makerworld-guide.mp4" controls autoplay loop muted playsinline preload="metadata">
+                                <video id="mw-tutorial-video" class="mw-video-player" src="makerworld-guide.mp4"
+                                    controls autoplay loop muted playsinline preload="metadata">
                                     您的浏览器不支持视频播放。 / Pelayar anda tidak menyokong main balik video.
                                 </video>
                                 <p class="mw-video-caption">
                                     🔁 视频会自动循环播放；可点击右下角全屏放大观看，或拖动进度条重看。<br>
-                                    <i>Video akan dimainkan secara berulang. Klik skrin penuh di penjuru bawah kanan untuk paparan lebih jelas.</i>
+                                    <i>Video akan dimainkan secara berulang. Klik skrin penuh di penjuru bawah kanan
+                                        untuk paparan lebih jelas.</i>
                                 </p>
                             </div>
 
                             <div class="mw-guide-box">
                                 <h4>⚠️ 选模必读排雷指南 / Panduan Penting Pemilihan Model</h4>
                                 <div class="mw-rule-item">
-                                    <strong>1. 🎨 手涂白模 vs AMS 最多4色限制 / Cat Tangan vs Had Maksimum 4 Warna (AMS)：</strong><br>
-                                    MakerWorld 上许多精美图片是作者<strong>手涂上色</strong>或渲染效果图，实际 3D 打印出来会是<strong>单色纯色</strong>！我们的打印机配有一台 AMS，<strong>最多只支持 4 种颜色自动换色打印</strong>（且模型本身必须带有多色/AMS配置）。<br>
-                                    <span style="font-size: 12px; color: #92400e;"><i>Gambar berwarna mungkin hasil cat tangan; cetakan 3D sebenar ialah satu warna sahaja. Pencetak AMS kami hanya menyokong maksimum 4 warna.</i></span>
+                                    <strong>1. 🎨 手涂白模 vs AMS 最多4色限制 / Cat Tangan vs Had Maksimum 4 Warna
+                                        (AMS)：</strong><br>
+                                    MakerWorld 上许多精美图片是作者<strong>手涂上色</strong>或渲染效果图，实际 3D
+                                    打印出来会是<strong>单色纯色</strong>！我们的打印机配有一台 AMS，<strong>最多只支持 4
+                                        种颜色自动换色打印</strong>（且模型本身必须带有多色/AMS配置）。<br>
+                                    <span style="font-size: 12px; color: #92400e;"><i>Gambar berwarna mungkin hasil cat
+                                            tangan; cetakan 3D sebenar ialah satu warna sahaja. Pencetak AMS kami hanya
+                                            menyokong maksimum 4 warna.</i></span>
                                 </div>
                                 <div class="mw-rule-item">
                                     <strong>2. 📏 尺寸与打印时间限制 / Had Saiz &amp; Masa Cetakan：</strong><br>
                                     模型尺寸不可超过打印盘大小，也不接收需要打印十几个小时的巨型模型。<br>
-                                    <span style="font-size: 12px; color: #92400e;"><i>Saiz model mesti muat atas tapak pencetak; model terlalu besar yang mengambil masa 10+ jam tidak diterima.</i></span>
+                                    <span style="font-size: 12px; color: #92400e;"><i>Saiz model mesti muat atas tapak
+                                            pencetak; model terlalu besar yang mengambil masa 10+ jam tidak
+                                            diterima.</i></span>
                                 </div>
                                 <div class="mw-rule-item" style="margin-bottom: 0;">
-                                    <strong>3. 🛠️ 避开易断悬空 &amp; 推荐搜索关键词 / Elak Bahagian Mudah Patah &amp; Kata Kunci Disyorkan：</strong><br>
+                                    <strong>3. 🛠️ 避开易断悬空 &amp; 推荐搜索关键词 / Elak Bahagian Mudah Patah &amp; Kata Kunci
+                                        Disyorkan：</strong><br>
                                     请勿挑选带有复杂悬空、极细长结构或需大量支撑的模型（如复杂动漫手办、细剑，拆支撑极易断）。<br>
-                                    💡 <strong>推荐搜索 / Cadangan Carian：</strong> <code>Print-in-Place</code>（一体打印 / Cetak Terus）、<code>Flexi</code>（关节可动 / Boleh Lentur）、<code>No Support</code>（免支撑 / Tanpa Sokongan）、<code>AMS</code>。<br>
-                                    <span style="font-size: 12px; color: #92400e;"><i>Elakkan model dengan bahagian terlalu halus atau memerlukan banyak sokongan kerana mudah patah.</i></span>
+                                    💡 <strong>推荐搜索 / Cadangan Carian：</strong> <code>Print-in-Place</code>（一体打印 / Cetak
+                                    Terus）、<code>Flexi</code>（关节可动 / Boleh Lentur）、<code>No Support</code>（免支撑 / Tanpa
+                                    Sokongan）、<code>AMS</code>。<br>
+                                    <span style="font-size: 12px; color: #92400e;"><i>Elakkan model dengan bahagian
+                                            terlalu halus atau memerlukan banyak sokongan kerana mudah patah.</i></span>
                                 </div>
                             </div>
 
-                            <label for="id_mw_url"><b>MakerWorld 模型链接或准确名称</b> <i>Pautan / Nama Tepat Model</i>: <span style="color: #ef4444;">*</span></label>
-                            <span class="helptext">请从 MakerWorld 复制网页链接（例如 https://makerworld.com/en/models/...）或写明模型完整名称+作者。<br><i>Sila tampal pautan MakerWorld atau tulis nama penuh model berserta nama pencipta.</i></span>
+                            <label for="id_mw_url"><b>MakerWorld 模型链接或准确名称</b> <i>Pautan / Nama Tepat Model</i>: <span
+                                    style="color: #ef4444;">*</span></label>
+                            <span class="helptext">请从 MakerWorld 复制网页链接（例如
+                                https://makerworld.com/en/models/...）或写明模型完整名称+作者。<br><i>Sila tampal pautan MakerWorld
+                                    atau tulis nama penuh model berserta nama pencipta.</i></span>
                             <input type="text" id="id_mw_url" placeholder="https://makerworld.com/en/models/...">
 
                             <label for="id_mw_color_mode"><b>打印颜色模式</b> <i>Mod Warna Cetakan</i>:</label>
                             <select id="id_mw_color_mode">
-                                <option value="1_Color" selected>🎨 单色打印 (最推荐，成功率高、价格实惠) / Satu Warna (Disyorkan)</option>
-                                <option value="AMS_4Color">🌈 AMS 多色打印 (最多 4 色 - 仅限模型自带多色配置) / Pelbagai Warna (Maks 4 Warna)</option>
+                                <option value="1_Color" selected>🎨 单色打印 (最推荐，成功率高、价格实惠) / Satu Warna (Disyorkan)
+                                </option>
+                                <option value="AMS_4Color">🌈 AMS 多色打印 (最多 4 色 - 仅限模型自带多色配置) / Pelbagai Warna (Maks 4
+                                    Warna)</option>
                             </select>
                         </div>
 
@@ -1347,7 +1372,8 @@
                         <div id="section-secondary-color" class="dynamic-field">
                             <label id="label_secondary_color" for="id_secondary_color">
                                 <b>第二种颜色</b> <i>Warna Kedua</i>:</label>
-                            <span class="helptext" id="helptext_secondary_color">单色与双色统一 RM4.00。<i>Harga sama RM4.00 untuk satu atau dua warna.</i></span>
+                            <span class="helptext" id="helptext_secondary_color">单色与双色统一 RM4.00。<i>Harga sama RM4.00
+                                    untuk satu atau dua warna.</i></span>
                             <select id="id_secondary_color">
                                 <option value="None" selected>❌ 无（单色） Tiada (Satu Warna)</option>
                                 <option value="Black">⚫ 黑色 Hitam</option>
@@ -1366,7 +1392,8 @@
                         </div>
 
                         <div id="section-tertiary-color" class="dynamic-field">
-                            <label id="label_tertiary_color" for="id_tertiary_color"><b>第三种颜色（细节）</b> <i>Warna Ketiga</i>:</label>
+                            <label id="label_tertiary_color" for="id_tertiary_color"><b>第三种颜色（细节）</b> <i>Warna
+                                    Ketiga</i>:</label>
                             <select id="id_tertiary_color">
                                 <option value="Black" selected>⚫ 黑色 Hitam</option>
                                 <option value="White">⚪ 白色 Putih</option>
@@ -1420,7 +1447,8 @@
                             <div class="swatch-row" data-target="id_keychain_name_color"></div>
                             <div id="same-color-warning" class="warning-banner">
                                 ⚠️ 提醒：底色与字色相同，印出来的名字会看不清楚哦！建议换一个对比色。<br>
-                                <i>Amaran: Warna tapak dan nama yang sama sukar dibaca! Sila pilih warna yang berbeza.</i>
+                                <i>Amaran: Warna tapak dan nama yang sama sukar dibaca! Sila pilih warna yang
+                                    berbeza.</i>
                             </div>
                         </div>
 
@@ -1428,33 +1456,41 @@
                             <label for="id_keychain_text"><b>要写什么名字？</b> <i>Tulis nama apa?</i> <span
                                     style="color: #ef4444;">*</span></label>
                             <span class="helptext">最多 15 个字符。<i>Maksimum 15 aksara.</i></span>
-                            <input type="text" id="id_keychain_text" value="" placeholder="例如 / Contoh: JAYDEN" maxlength="15">
+                            <input type="text" id="id_keychain_text" value="" placeholder="例如 / Contoh: JAYDEN"
+                                maxlength="15">
                         </div>
 
                         <div id="field-font" class="dynamic-field">
                             <label for="id_font_style"><b>字体选择</b> <i>Pilihan Fon</i>:</label>
                             <select id="id_font_style">
-                                <option value="Archivo Black" style="font-family: 'Archivo Black', sans-serif;" selected>Archivo
+                                <option value="Archivo Black" style="font-family: 'Archivo Black', sans-serif;"
+                                    selected>Archivo
                                     Black</option>
                                 <option value="Audiowide" style="font-family: 'Audiowide', cursive;">Audiowide</option>
                                 <option value="Bangers" style="font-family: 'Bangers', cursive;">Bangers</option>
-                                <option value="Bebas Neue" style="font-family: 'Bebas Neue', sans-serif;">Bebas Neue</option>
+                                <option value="Bebas Neue" style="font-family: 'Bebas Neue', sans-serif;">Bebas Neue
+                                </option>
                                 <option value="Bungee" style="font-family: 'Bungee', cursive;">Bungee</option>
-                                <option value="Changa One" style="font-family: 'Changa One', cursive;">Changa One</option>
+                                <option value="Changa One" style="font-family: 'Changa One', cursive;">Changa One
+                                </option>
                                 <option value="DynaPuff" style="font-family: 'DynaPuff', cursive;">DynaPuff</option>
-                                <option value="Noto Sans" style="font-family: 'Noto Sans', sans-serif; font-weight: 700;">Noto
+                                <option value="Noto Sans"
+                                    style="font-family: 'Noto Sans', sans-serif; font-weight: 700;">Noto
                                     Sans</option>
                                 <option value="Pacifico" style="font-family: 'Pacifico', cursive;">Pacifico</option>
-                                <option value="Poppins" style="font-family: 'Poppins', sans-serif; font-weight: 700;">Poppins
+                                <option value="Poppins" style="font-family: 'Poppins', sans-serif; font-weight: 700;">
+                                    Poppins
                                 </option>
-                                <option value="Press Start 2P" style="font-family: 'Press Start 2P', cursive;">Press Start 2P
+                                <option value="Press Start 2P" style="font-family: 'Press Start 2P', cursive;">Press
+                                    Start 2P
                                 </option>
                             </select>
                         </div>
 
                         <div id="field-width" class="dynamic-field">
                             <label for="id_keychain_width"><b>钥匙扣尺寸</b> <i>Saiz Rantai Kunci</i>:</label>
-                            <span class="helptext">请选择钥匙扣尺寸（全部尺寸统一 RM4.00）。<i>Pilih saiz rantai kunci (Semua saiz RM4.00).</i></span>
+                            <span class="helptext">请选择钥匙扣尺寸（全部尺寸统一 RM4.00）。<i>Pilih saiz rantai kunci (Semua saiz
+                                    RM4.00).</i></span>
                             <select id="id_keychain_width" required>
                                 <option value="15" selected>小号 (15mm) Kecil - RM 4.00</option>
                                 <option value="22">中号 (22mm) Sederhana - RM 4.00</option>
@@ -1465,13 +1501,15 @@
                         <div id="section-ring-add-on" class="dynamic-field">
                             <div class="checkbox-row">
                                 <input type="checkbox" id="id_add_keychain_ring">
-                                <label id="label_ring_addon" for="id_add_keychain_ring"><b>加钥匙圈/铁环 (+RM1.00)</b> <i>Tambah Gelang Kunci Besi (+RM1.00)</i></label>
+                                <label id="label_ring_addon" for="id_add_keychain_ring"><b>加钥匙圈/铁环 (+RM1.00)</b>
+                                    <i>Tambah Gelang Kunci Besi (+RM1.00)</i></label>
                             </div>
                         </div>
 
                         <!-- MakerWorld 备注和必读勾选 -->
                         <div id="section-mw-notes" class="dynamic-field">
-                            <label for="id_mw_notes"><b>订单备注 / 尺寸或配色说明（选填）</b> <i>Catatan Tambahan / Saiz &amp; Warna (Pilihan)</i>:</label>
+                            <label for="id_mw_notes"><b>订单备注 / 尺寸或配色说明（选填）</b> <i>Catatan Tambahan / Saiz &amp; Warna
+                                    (Pilihan)</i>:</label>
                             <textarea id="id_mw_notes" rows="2"
                                 placeholder="例如：想印小一点（大约手掌一半大）、只印第1盘、或指定各个部件颜色... / Cth: Cetak saiz kecil, bahagian tertentu warna biru..."></textarea>
 
@@ -1479,7 +1517,9 @@
                                 <input type="checkbox" id="id_mw_confirm">
                                 <label for="id_mw_confirm">
                                     我明白：老师会先检查模型能否打印并报价；若原图是手涂模型，印出来会是纯色（单色或最多4色）。<br>
-                                    <span style="font-size: 12px; color: #7c2d12;"><i>Saya faham: cikgu akan menyemak kebolehan cetakan &amp; memberi sebut harga dahulu; gambar cat tangan akan dicetak sebagai warna filamen biasa.</i></span>
+                                    <span style="font-size: 12px; color: #7c2d12;"><i>Saya faham: cikgu akan menyemak
+                                            kebolehan cetakan &amp; memberi sebut harga dahulu; gambar cat tangan akan
+                                            dicetak sebagai warna filamen biasa.</i></span>
                                 </label>
                             </div>
                         </div>
@@ -1493,11 +1533,12 @@
                                 <i>Pratonton</i>:
                             </p>
                             <svg width="240" height="75" viewBox="0 0 220 70" xmlns="http://www.w3.org/2000/svg">
-                                <rect id="kc-base" x="30" y="10" width="180" height="50" rx="10" fill="#3b82f6" stroke="#1d4ed8"
+                                <rect id="kc-base" x="30" y="10" width="180" height="50" rx="10" fill="#3b82f6"
+                                    stroke="#1d4ed8" stroke-width="4" />
+                                <circle id="kc-ring" cx="18" cy="35" r="12" fill="none" stroke="#1d4ed8"
                                     stroke-width="4" />
-                                <circle id="kc-ring" cx="18" cy="35" r="12" fill="none" stroke="#1d4ed8" stroke-width="4" />
-                                <text id="kc-text" x="120" y="43" font-family="'Archivo Black', sans-serif" font-size="20"
-                                    font-weight="bold" fill="#ffffff" stroke="#d1d5db" stroke-width="1"
+                                <text id="kc-text" x="120" y="43" font-family="'Archivo Black', sans-serif"
+                                    font-size="20" font-weight="bold" fill="#ffffff" stroke="#d1d5db" stroke-width="1"
                                     text-anchor="middle">你的名字 / NAMA</text>
                             </svg>
                         </div>
@@ -1511,12 +1552,12 @@
                                     <path id="tumbler-handle" d="M 100 55 L 125 55 L 125 85 L 97 85" fill="none"
                                         stroke="#d1d5db" stroke-width="8" stroke-linejoin="round" />
                                     <path id="tumbler-body"
-                                        d="M 45 40 L 105 40 L 95 95 L 85 95 L 85 130 L 65 130 L 65 95 L 55 95 Z" fill="#ffffff"
-                                        stroke="#d1d5db" stroke-width="4" stroke-linejoin="round" />
-                                    <ellipse id="tumbler-lid" cx="75" cy="40" rx="30" ry="8" fill="#ffffff" stroke="#d1d5db"
-                                        stroke-width="4" />
-                                    <rect id="tumbler-straw" x="71" y="10" width="8" height="30" fill="#ffffff" stroke="#d1d5db"
-                                        stroke-width="4" rx="2" />
+                                        d="M 45 40 L 105 40 L 95 95 L 85 95 L 85 130 L 65 130 L 65 95 L 55 95 Z"
+                                        fill="#ffffff" stroke="#d1d5db" stroke-width="4" stroke-linejoin="round" />
+                                    <ellipse id="tumbler-lid" cx="75" cy="40" rx="30" ry="8" fill="#ffffff"
+                                        stroke="#d1d5db" stroke-width="4" />
+                                    <rect id="tumbler-straw" x="71" y="10" width="8" height="30" fill="#ffffff"
+                                        stroke="#d1d5db" stroke-width="4" rx="2" />
                                     <circle id="tumbler-ring" cx="120" cy="100" r="8" fill="none" stroke="#9ca3af"
                                         stroke-width="3" style="display: none;" />
                                 </g>
@@ -1524,26 +1565,32 @@
                         </div>
 
                         <div id="preview-flexicat" class="preview-box">
-                            <p style="margin-top: 0; color: #475569; font-weight: bold; font-size: 14px;"><b>猫咪主题与预览</b> <i>Tema &amp; Pratonton Kucing</i>:</p>
+                            <p style="margin-top: 0; color: #475569; font-weight: bold; font-size: 14px;"><b>猫咪主题与预览</b>
+                                <i>Tema &amp; Pratonton Kucing</i>:
+                            </p>
 
                             <div
                                 style="display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; justify-content: center;">
                                 <button type="button" class="theme-btn" data-cat-theme="sakura"
                                     onclick="setCatTheme('Pink', 'White', 'Black')"
-                                    style="background: #fdf2f8; color: #ec4899; border: 1px solid #fbcfe8;">🌸 樱花 Sakura</button>
+                                    style="background: #fdf2f8; color: #ec4899; border: 1px solid #fbcfe8;">🌸 樱花
+                                    Sakura</button>
                                 <button type="button" class="theme-btn" data-cat-theme="ocean"
                                     onclick="setCatTheme('Turquoise', 'White', 'Blue')"
-                                    style="background: #eff6ff; color: #3b82f6; border: 1px solid #bfdbfe;">🌊 海洋 Ocean</button>
+                                    style="background: #eff6ff; color: #3b82f6; border: 1px solid #bfdbfe;">🌊 海洋
+                                    Ocean</button>
                                 <button type="button" class="theme-btn" data-cat-theme="dracula"
                                     onclick="setCatTheme('Black', 'Red', 'White')"
-                                    style="background: #fee2e2; color: #b91c1c; border: 1px solid #fecaca;">🧛 德古拉 Dracula</button>
+                                    style="background: #fee2e2; color: #b91c1c; border: 1px solid #fecaca;">🧛 德古拉
+                                    Dracula</button>
                                 <button type="button" class="theme-btn" data-cat-theme="bumblebee"
                                     onclick="setCatTheme('Black', 'Yellow', 'White')"
                                     style="background: #fefce8; color: #ca8a04; border: 1px solid #fef08a;">🐝
                                     大黄蜂 Bumblebee</button>
                                 <button type="button" class="theme-btn" data-cat-theme="panda"
                                     onclick="setCatTheme('Black', 'White', 'White')"
-                                    style="background: #f3f4f6; color: #1f2937; border: 1px solid #d1d5db;">🐼 熊猫 Panda</button>
+                                    style="background: #f3f4f6; color: #1f2937; border: 1px solid #d1d5db;">🐼 熊猫
+                                    Panda</button>
                                 <button type="button" class="theme-btn" data-cat-theme="redpanda"
                                     onclick="setCatTheme('Red', 'White', 'Black')"
                                     style="background: #fef2f2; color: #ef4444; border: 1px solid #fecaca;">🦊 小熊猫 Red
@@ -1553,7 +1600,8 @@
                             <div id="flexicat-img" style="display: none; margin-bottom: 10px;">
                                 <img id="flexicat-real-image" src="" alt="Flexi Cat Theme"
                                     style="max-width: 100%; max-height: 280px; height: auto; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.12);">
-                                <p style="font-size: 12px; color: #059669; margin-top: 6px;">✨ 6款限定预设配色 (点击上方按钮切换主题)<br><i>6 Tema Warna Terhad (Klik butang di atas untuk menukar)</i></p>
+                                <p style="font-size: 12px; color: #059669; margin-top: 6px;">✨ 6款限定预设配色
+                                    (点击上方按钮切换主题)<br><i>6 Tema Warna Terhad (Klik butang di atas untuk menukar)</i></p>
                             </div>
 
                             <svg id="flexicat-svg" width="220" height="210" viewBox="0 0 220 210"
@@ -1572,7 +1620,8 @@
                                     <polygon points="-15,35 0,60 15,35" class="cat-sec-tail" stroke-width="2"
                                         stroke-linejoin="round" />
 
-                                    <rect x="-25" y="10" width="50" height="35" rx="15" class="cat-main" stroke-width="2" />
+                                    <rect x="-25" y="10" width="50" height="35" rx="15" class="cat-main"
+                                        stroke-width="2" />
                                     <rect x="-15" y="15" width="30" height="25" rx="10" class="cat-sec" />
 
                                     <circle cx="-25" cy="20" r="7" class="cat-main" stroke-width="2" />
@@ -1615,7 +1664,8 @@
                         </div>
 
                         <div id="preview-flexibunny" class="preview-box">
-                            <p style="margin-top: 0; color: #475569; font-weight: bold; font-size: 14px;"><b>兔子主题选择</b> <i>Tema &amp; Pratonton Arnab</i>:
+                            <p style="margin-top: 0; color: #475569; font-weight: bold; font-size: 14px;"><b>兔子主题选择</b>
+                                <i>Tema &amp; Pratonton Arnab</i>:
                             </p>
 
                             <div
@@ -1626,68 +1676,88 @@
                                     草莓 Strawberi</button>
                                 <button type="button" class="theme-btn" data-bunny-theme="Mint"
                                     onclick="setBunnyTheme('Mint', 'Green', 'White', 'Pink')"
-                                    style="background: #eff6ff; color: #10b981; border: 1px solid #a7f3d0;">🧊 薄荷 Pudina</button>
+                                    style="background: #eff6ff; color: #10b981; border: 1px solid #a7f3d0;">🧊 薄荷
+                                    Pudina</button>
                                 <button type="button" class="theme-btn" data-bunny-theme="Lemon"
                                     onclick="setBunnyTheme('Lemon', 'Yellow', 'White', 'Pink')"
-                                    style="background: #fefce8; color: #ca8a04; border: 1px solid #fef08a;">🍋 柠檬 Lemon</button>
+                                    style="background: #fefce8; color: #ca8a04; border: 1px solid #fef08a;">🍋 柠檬
+                                    Lemon</button>
                                 <button type="button" class="theme-btn" data-bunny-theme="Grape"
                                     onclick="setBunnyTheme('Grape', 'Purple', 'White', 'Pink')"
-                                    style="background: #f3e8ff; color: #7e22ce; border: 1px solid #e9d5ff;">🍇 葡萄 Anggur</button>
+                                    style="background: #f3e8ff; color: #7e22ce; border: 1px solid #e9d5ff;">🍇 葡萄
+                                    Anggur</button>
                                 <button type="button" class="theme-btn" data-bunny-theme="Peach"
                                     onclick="setBunnyTheme('Peach', 'Pink', 'White', 'White')"
-                                    style="background: #fef2f2; color: #ef4444; border: 1px solid #fecaca;">🍑 蜜桃 Pic</button>
+                                    style="background: #fef2f2; color: #ef4444; border: 1px solid #fecaca;">🍑 蜜桃
+                                    Pic</button>
                                 <button type="button" class="theme-btn" data-bunny-theme="Vanilla"
                                     onclick="setBunnyTheme('Vanilla', 'White', 'White', 'Pink')"
-                                    style="background: #f9fafb; color: #374151; border: 1px solid #d1d5db;">🍦 香草 Vanila</button>
+                                    style="background: #f9fafb; color: #374151; border: 1px solid #d1d5db;">🍦 香草
+                                    Vanila</button>
                             </div>
 
                             <div id="flexibunny-img" style="margin-bottom: 10px;">
                                 <img id="flexibunny-real-image" src="" alt="Flexi Bunny Theme"
                                     style="max-width: 100%; max-height: 280px; height: auto; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.12); display: none;">
-                                <p style="font-size: 12px; color: #059669; margin-top: 6px;">✨ 6款限定预设配色 / <i>6 Tema Warna Terhad</i></p>
+                                <p style="font-size: 12px; color: #059669; margin-top: 6px;">✨ 6款限定预设配色 / <i>6 Tema
+                                        Warna Terhad</i></p>
                             </div>
                         </div>
 
                         <div id="preview-clicker" class="preview-box">
-                            <p style="margin-top: 0; color: #475569; font-weight: bold; font-size: 14px;"><b>解压按键实时预览</b> <i>Pratonton Butang Klik</i>:
+                            <p style="margin-top: 0; color: #475569; font-weight: bold; font-size: 14px;">
+                                <b>解压按键实时预览</b> <i>Pratonton Butang Klik</i>:
                             </p>
-                            <svg id="clicker-svg" width="300" height="150" viewBox="0 0 260 130" xmlns="http://www.w3.org/2000/svg"></svg>
-                            <p id="clicker-preview-caption" style="font-size: 12px; color: #475569; margin-top: 8px; margin-bottom: 0; font-weight: 600;"></p>
+                            <svg id="clicker-svg" width="300" height="150" viewBox="0 0 260 130"
+                                xmlns="http://www.w3.org/2000/svg"></svg>
+                            <p id="clicker-preview-caption"
+                                style="font-size: 12px; color: #475569; margin-top: 8px; margin-bottom: 0; font-weight: 600;">
+                            </p>
                         </div>
 
                         <!-- INFO CARDS -->
                         <div id="info-keychain" class="info-card">
                             <strong>🔑 <b>名字钥匙扣</b> / <i>Rantai Kunci Nama</i></strong><br>
-                            • 价格 / <i>Harga</i>: <strong>RM4.00</strong>（小 15mm / 中 22mm / 大 30mm · <i>Kecil / Sederhana / Besar</i>）<br>
+                            • 价格 / <i>Harga</i>: <strong>RM4.00</strong>（小 15mm / 中 22mm / 大 30mm · <i>Kecil / Sederhana
+                                / Besar</i>）<br>
                             • 颜色 / <i>Warna</i>: 可自由搭配底色和字色！<i>Boleh pilih warna tapak dan nama secara bebas!</i><br>
-                            • 加钥匙圈 / <i>Tambah Gelang Kunci</i> (+RM1.00 = <strong>RM5.00</strong>): 可挂在书包或钥匙上！<i>Boleh digantung pada beg!</i>
+                            • 加钥匙圈 / <i>Tambah Gelang Kunci</i> (+RM1.00 = <strong>RM5.00</strong>): 可挂在书包或钥匙上！<i>Boleh
+                                digantung pada beg!</i>
                         </div>
 
                         <div id="info-tumbler" class="info-card">
                             <strong>🥤 <b>迷你保温杯（润唇膏盒）</b> / <i>Tumbler Mini</i></strong><br>
-                            • 价格 / <i>Harga</i>: <strong>RM4.00</strong>（单色或双色统一价 / <i>Harga sama untuk 1 atau 2 warna</i>）<br>
-                            • 加钥匙圈 / <i>Tambah Gelang Kunci</i> (+RM1.00 = <strong>RM5.00</strong>): 可挂在书包上！<i>Boleh digantung pada beg!</i>
+                            • 价格 / <i>Harga</i>: <strong>RM4.00</strong>（单色或双色统一价 / <i>Harga sama untuk 1 atau 2
+                                warna</i>）<br>
+                            • 加钥匙圈 / <i>Tambah Gelang Kunci</i> (+RM1.00 = <strong>RM5.00</strong>): 可挂在书包上！<i>Boleh
+                                digantung pada beg!</i>
                         </div>
 
                         <div id="info-flexicat" class="info-card"
                             style="border-left-color: #ec4899; background-color: #fdf2f8; color: #831843;">
                             <strong>🐱 <b>软体猫咪</b> / <i>Kucing Flexi</i></strong><br>
-                            • 价格 / <i>Harga</i>: <strong>RM4.00</strong> | 6款限定预设配色 / <i>Pilih daripada 6 tema comel!</i><br>
-                            • 加钥匙圈 / <i>Tambah Gelang Kunci</i> (+RM1.00 = <strong>RM5.00</strong>): 可挂在书包上！<i>Boleh digantung pada beg!</i>
+                            • 价格 / <i>Harga</i>: <strong>RM4.00</strong> | 6款限定预设配色 / <i>Pilih daripada 6 tema
+                                comel!</i><br>
+                            • 加钥匙圈 / <i>Tambah Gelang Kunci</i> (+RM1.00 = <strong>RM5.00</strong>): 可挂在书包上！<i>Boleh
+                                digantung pada beg!</i>
                         </div>
 
                         <div id="info-flexibunny" class="info-card"
                             style="border-left-color: #a855f7; background-color: #faf5ff; color: #581c87;">
                             <strong>🐰 <b>可爱复活兔</b> / <i>Arnab Flexi</i></strong><br>
-                            • 价格 / <i>Harga</i>: <strong>RM4.00</strong> | 6款限定预设配色 / <i>Pilih daripada 6 tema comel!</i><br>
-                            • 加钥匙圈 / <i>Tambah Gelang Kunci</i> (+RM1.00 = <strong>RM5.00</strong>): 可挂在书包上！<i>Boleh digantung pada beg!</i>
+                            • 价格 / <i>Harga</i>: <strong>RM4.00</strong> | 6款限定预设配色 / <i>Pilih daripada 6 tema
+                                comel!</i><br>
+                            • 加钥匙圈 / <i>Tambah Gelang Kunci</i> (+RM1.00 = <strong>RM5.00</strong>): 可挂在书包上！<i>Boleh
+                                digantung pada beg!</i>
                         </div>
 
                         <div id="info-clicker" class="info-card"
                             style="border-left-color: #0ea5e9; background-color: #f0f9ff; color: #0c4a6e;">
                             <strong>⌨️ <b>解压按键</b> / <i>Butang Klik Fidget</i></strong><br>
-                            • 价格 / <i>Harga</i>: <strong>每颗按键 RM2.00</strong>（<i>RM2.00 setiap butang</i> — 例：3 键 = RM6.00，3×3 = RM18.00）<br>
-                            • 颜色 / <i>Warna</i>: 自由搭配<strong>底座颜色</strong>与<strong>按键颜色</strong>！<i>Pilih warna tapak &amp; butang!</i><br>
+                            • 价格 / <i>Harga</i>: <strong>每颗按键 RM2.00</strong>（<i>RM2.00 setiap butang</i> — 例：3 键 =
+                            RM6.00，3×3 = RM18.00）<br>
+                            • 颜色 / <i>Warna</i>: 自由搭配<strong>底座颜色</strong>与<strong>按键颜色</strong>！<i>Pilih warna tapak
+                                &amp; butang!</i><br>
                             • 加钥匙圈 / <i>Tambah Gelang Kunci</i> (+RM1.00): 可挂在书包或钥匙上！<i>Boleh digantung pada beg!</i>
                         </div>
 
@@ -1695,8 +1765,10 @@
                             style="border-left-color: #ea580c; background-color: #fff7ed; color: #7c2d12;">
                             <strong>🌐 <b>MakerWorld 自选模型评估</b> / <i>Model Pilihan Sendiri</i></strong><br>
                             找不到喜欢的款式？点击下方绿色按钮去 MakerWorld 逛一逛，选好模型后把链接粘贴到左侧提交即可！潘老师会远程帮你切片检查可印性并报价。<br>
-                            <i>Tak jumpa rekaan yang diminati? Pilih model dari MakerWorld dan hantarkan pautan untuk semakan harga oleh cikgu!</i>
-                            <a href="https://makerworld.com" target="_blank" rel="noopener noreferrer" class="mw-open-btn">
+                            <i>Tak jumpa rekaan yang diminati? Pilih model dari MakerWorld dan hantarkan pautan untuk
+                                semakan harga oleh cikgu!</i>
+                            <a href="https://makerworld.com" target="_blank" rel="noopener noreferrer"
+                                class="mw-open-btn">
                                 🚀 前往 MakerWorld.com 挑选模型 / Pergi ke MakerWorld.com
                             </a>
                         </div>
@@ -1746,7 +1818,8 @@
                 <button type="button" class="modal-close-btn" onclick="closeBoothBoard()">✕</button>
             </div>
             <div class="modal-body">
-                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 12px;">
+                <div
+                    style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 12px;">
                     <div class="board-tabs" style="margin-bottom: 0;">
                         <button type="button" class="board-tab-btn active" data-filter="all"
                             onclick="setBoardFilter('all')">全部订单 · Semua</button>
@@ -1763,7 +1836,8 @@
                 </div>
             </div>
             <div class="modal-footer">
-                <span style="font-size: 12px; color: #64748b; margin-right: auto;">每 10 秒自动同步老师报价 / Disegerak setiap 10 saat</span>
+                <span style="font-size: 12px; color: #64748b; margin-right: auto;">每 10 秒自动同步老师报价 / Disegerak setiap 10
+                    saat</span>
                 <button type="button" class="btn-secondary" onclick="closeBoothBoard()">关闭 / Tutup</button>
             </div>
         </div>
@@ -1784,11 +1858,14 @@
         </div>
         <div class="chat-quick-chips">
             <button type="button" class="chat-chip"
-                onclick="sendQuickChat('老师，刚有顾客提交了 MakerWorld 模型求报价！ / Cikgu, ada model MakerWorld baharu untuk sebut harga!')">🙋 有新模型求报价 · Minta Sebut Harga</button>
+                onclick="sendQuickChat('老师，刚有顾客提交了 MakerWorld 模型求报价！ / Cikgu, ada model MakerWorld baharu untuk sebut harga!')">🙋
+                有新模型求报价 · Minta Sebut Harga</button>
             <button type="button" class="chat-chip"
-                onclick="sendQuickChat('老师，顾客问大概什么时候可以拿到成品？ / Cikgu, bila siap dicetak?')">⏱️ 问打印时间 · Bila Siap?</button>
+                onclick="sendQuickChat('老师，顾客问大概什么时候可以拿到成品？ / Cikgu, bila siap dicetak?')">⏱️ 问打印时间 · Bila
+                Siap?</button>
             <button type="button" class="chat-chip"
-                onclick="sendQuickChat('老师，顾客想修改刚才的订单可以吗？ / Cikgu, boleh ubah pesanan tadi?')">✏️ 想改订单 · Ubah Pesanan</button>
+                onclick="sendQuickChat('老师，顾客想修改刚才的订单可以吗？ / Cikgu, boleh ubah pesanan tadi?')">✏️ 想改订单 · Ubah
+                Pesanan</button>
         </div>
         <div class="chat-input-row">
             <input type="text" id="booth-chat-input" placeholder="输入消息给潘老师... / Tulis mesej kepada cikgu..."
@@ -2323,7 +2400,7 @@
             const mwVideo = document.getElementById('mw-tutorial-video');
             if (mwVideo) {
                 if (modelChoice === 'MakerWorld') {
-                    mwVideo.play().catch(() => {});
+                    mwVideo.play().catch(() => { });
                 } else if (!mwVideo.paused) {
                     mwVideo.pause();
                 }
